@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogItemEndpoints;
+namespace NEXStore.PublicApi.CatalogItemEndpoints;
 
 public class UpdateCatalogItemRequest : BaseRequest
 {

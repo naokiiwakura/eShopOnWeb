@@ -2,7 +2,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
 
-namespace Microsoft.eShopWeb.Web.ViewModels.Manage;
+namespace NEXStore.Web.ViewModels.Manage;
 
 public class EnableAuthenticatorViewModel
 {

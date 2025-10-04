@@ -2,11 +2,11 @@
 using System.Threading.Tasks;
 using Ardalis.GuardClauses;
 using Ardalis.Result;
-using Microsoft.eShopWeb.ApplicationCore.Entities.BasketAggregate;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.ApplicationCore.Specifications;
+using NEXStore.ApplicationCore.Entities.BasketAggregate;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Specifications;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Services;
+namespace NEXStore.ApplicationCore.Services;
 
 public class BasketService : IBasketService
 {

@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Microsoft.eShopWeb.Web.ViewModels.Account;
+namespace NEXStore.Web.ViewModels.Account;
 
 public class ResetPasswordViewModel
 {

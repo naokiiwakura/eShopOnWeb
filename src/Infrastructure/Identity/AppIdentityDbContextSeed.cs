@@ -1,9 +1,9 @@
 ﻿using System.Threading.Tasks;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.eShopWeb.ApplicationCore.Constants;
+using NEXStore.ApplicationCore.Constants;
 
-namespace Microsoft.eShopWeb.Infrastructure.Identity;
+namespace NEXStore.Infrastructure.Identity;
 
 public class AppIdentityDbContextSeed
 {

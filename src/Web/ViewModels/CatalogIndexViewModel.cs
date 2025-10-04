@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc.Rendering;
 
-namespace Microsoft.eShopWeb.Web.ViewModels;
+namespace NEXStore.Web.ViewModels;
 
 public class CatalogIndexViewModel
 {

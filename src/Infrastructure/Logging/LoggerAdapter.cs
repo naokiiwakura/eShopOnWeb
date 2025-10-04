@@ -1,7 +1,7 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+﻿using NEXStore.ApplicationCore.Interfaces;
 using Microsoft.Extensions.Logging;
 
-namespace Microsoft.eShopWeb.Infrastructure.Logging;
+namespace NEXStore.Infrastructure.Logging;
 
 public class LoggerAdapter<T> : IAppLogger<T>
 {

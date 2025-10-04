@@ -1,7 +1,7 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace Microsoft.eShopWeb.Infrastructure.Identity.Migrations;
+namespace NEXStore.Infrastructure.Identity.Migrations;
 
 public partial class InitialIdentityModel : Migration
 {

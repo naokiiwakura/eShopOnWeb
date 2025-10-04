@@ -1,6 +1,6 @@
 ﻿using Ardalis.Specification;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Interfaces;
+namespace NEXStore.ApplicationCore.Interfaces;
 
 public interface IReadRepository<T> : IReadRepositoryBase<T> where T : class, IAggregateRoot
 {

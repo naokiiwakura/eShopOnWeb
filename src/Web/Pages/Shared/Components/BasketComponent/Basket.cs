@@ -3,11 +3,11 @@ using System.Threading.Tasks;
 using Ardalis.GuardClauses;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.eShopWeb.Infrastructure.Identity;
-using Microsoft.eShopWeb.Web.Interfaces;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.Infrastructure.Identity;
+using NEXStore.Web.Interfaces;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Pages.Shared.Components.BasketComponent;
+namespace NEXStore.Web.Pages.Shared.Components.BasketComponent;
 
 public class Basket : ViewComponent
 {

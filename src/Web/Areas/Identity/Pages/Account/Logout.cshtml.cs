@@ -4,11 +4,11 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.Infrastructure.Identity;
-using Microsoft.eShopWeb.Web.Configuration;
+using NEXStore.Infrastructure.Identity;
+using NEXStore.Web.Configuration;
 using Microsoft.Extensions.Caching.Memory;
 
-namespace Microsoft.eShopWeb.Web.Areas.Identity.Pages.Account;
+namespace NEXStore.Web.Areas.Identity.Pages.Account;
 
 //TODO : replace IMemoryCache by distributed cache if you are in multi-host scenario
 public class LogoutModel : PageModel

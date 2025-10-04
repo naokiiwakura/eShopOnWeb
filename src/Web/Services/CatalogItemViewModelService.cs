@@ -1,10 +1,10 @@
 ﻿using Ardalis.GuardClauses;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Web.Interfaces;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Web.Interfaces;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Services;
+namespace NEXStore.Web.Services;
 
 public class CatalogItemViewModelService : ICatalogItemViewModelService
 {

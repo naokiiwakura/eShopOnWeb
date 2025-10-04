@@ -1,10 +1,10 @@
 ﻿using System.Reflection;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.ApplicationCore.Entities.BasketAggregate;
-using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.ApplicationCore.Entities.BasketAggregate;
+using NEXStore.ApplicationCore.Entities.OrderAggregate;
 
-namespace Microsoft.eShopWeb.Infrastructure.Data;
+namespace NEXStore.Infrastructure.Data;
 
 public class CatalogContext : DbContext
 {

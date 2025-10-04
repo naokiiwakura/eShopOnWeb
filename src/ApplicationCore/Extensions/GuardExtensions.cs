@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
-using Microsoft.eShopWeb.ApplicationCore.Entities.BasketAggregate;
-using Microsoft.eShopWeb.ApplicationCore.Exceptions;
+using NEXStore.ApplicationCore.Entities.BasketAggregate;
+using NEXStore.ApplicationCore.Exceptions;
 
 namespace Ardalis.GuardClauses;
 

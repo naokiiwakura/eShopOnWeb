@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.Web.ViewModels;
+﻿namespace NEXStore.Web.ViewModels;
 
 public class PaginationInfoViewModel
 {

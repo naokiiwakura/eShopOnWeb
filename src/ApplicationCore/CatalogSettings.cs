@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb;
+﻿namespace NEXStore;
 
 public class CatalogSettings
 {

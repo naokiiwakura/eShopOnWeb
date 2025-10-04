@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Microsoft.eShopWeb.Web.Extensions;
+namespace NEXStore.Web.Extensions;
 
 public static class CacheHelpers
 {

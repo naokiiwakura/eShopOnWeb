@@ -1,7 +1,7 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Entities.BasketAggregate;
-using Microsoft.eShopWeb.Web.Pages.Basket;
+﻿using NEXStore.ApplicationCore.Entities.BasketAggregate;
+using NEXStore.Web.Pages.Basket;
 
-namespace Microsoft.eShopWeb.Web.Interfaces;
+namespace NEXStore.Web.Interfaces;
 
 public interface IBasketViewModelService
 {

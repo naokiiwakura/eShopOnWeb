@@ -1,7 +1,7 @@
 ﻿using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Routing;
 
-namespace Microsoft.eShopWeb.Web;
+namespace NEXStore.Web;
 
 public class SlugifyParameterTransformer : IOutboundParameterTransformer
 {

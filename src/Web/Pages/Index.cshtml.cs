@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.Web.Services;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.Web.Services;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Pages;
+namespace NEXStore.Web.Pages;
 
 public class IndexModel : PageModel
 {

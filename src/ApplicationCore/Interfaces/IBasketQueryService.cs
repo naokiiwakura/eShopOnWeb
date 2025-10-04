@@ -1,6 +1,6 @@
 ﻿using System.Threading.Tasks;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Interfaces;
+namespace NEXStore.ApplicationCore.Interfaces;
 
 /// <summary>
 /// Specific query used to fetch count without running in memory

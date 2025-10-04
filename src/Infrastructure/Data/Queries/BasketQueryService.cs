@@ -1,9 +1,9 @@
 ﻿using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Interfaces;
 
-namespace Microsoft.eShopWeb.Infrastructure.Data.Queries;
+namespace NEXStore.Infrastructure.Data.Queries;
 
 public class BasketQueryService : IBasketQueryService
 {

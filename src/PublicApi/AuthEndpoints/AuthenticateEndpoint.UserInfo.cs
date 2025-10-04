@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace Microsoft.eShopWeb.PublicApi.AuthEndpoints;
+namespace NEXStore.PublicApi.AuthEndpoints;
 
 public class UserInfo
 {

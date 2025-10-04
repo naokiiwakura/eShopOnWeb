@@ -1,7 +1,6 @@
-# Microsoft eShopOnWeb ASP.NET Core Reference Application
+# NEX Store ASP.NET Core Reference Application
 
 > eShop sample applications have been updated and moved to https://github.com/dotnet/eShop. Active development will continue there. We also recommend the [Reliable Web App](https://learn.microsoft.com/azure/architecture/web-apps/guides/reliable-web-app/overview) patterns guidance for building web apps with enterprise app patterns.
-
 
 > A new community supported version of eShopOnWeb can be found at https://github.com/NimblePros/eShopOnWeb
 
@@ -11,13 +10,13 @@ A list of Frequently Asked Questions about this repository can be found [here](h
 
 ## Overview Video
 
-[Steve "ardalis" Smith](https://twitter.com/ardalis) recorded [a live stream providing an overview of the eShopOnWeb reference app](https://www.youtube.com/watch?v=vRZ8ucGac8M&ab_channel=Ardalis) in October 2020. 
+[Steve "ardalis" Smith](https://twitter.com/ardalis) recorded [a live stream providing an overview of the eShopOnWeb reference app](https://www.youtube.com/watch?v=vRZ8ucGac8M&ab_channel=Ardalis) in October 2020.
 
 ## eBook
 
 This reference application is meant to support the free .PDF download ebook: [Architecting Modern Web Applications with ASP.NET Core and Azure](https://aka.ms/webappebook), updated to **ASP.NET Core 8.0**. [Also available in ePub/mobi formats](https://dotnet.microsoft.com/learn/web/aspnet-architecture).
 
-You can also read the book in online pages at the .NET docs here: 
+You can also read the book in online pages at the .NET docs here:
 https://docs.microsoft.com/dotnet/architecture/modern-web-apps-azure/
 
 [<img src="https://dotnet.microsoft.com/blob-assets/images/e-books/aspnet.png" height="300" />](https://dotnet.microsoft.com/learn/web/aspnet-architecture)
@@ -27,7 +26,9 @@ The **eShopOnWeb** sample is related to the [eShopOnContainers](https://github.c
 The goal for this sample is to demonstrate some of the principles and patterns described in the [eBook](https://aka.ms/webappebook). It is not meant to be an eCommerce reference application, and as such it does not implement many features that would be obvious and/or essential to a real eCommerce application.
 
 > ### VERSIONS
+>
 > #### The `main` branch is currently running ASP.NET Core 8.0.
+>
 > #### Older versions are tagged.
 
 ## Topics (eBook TOC)
@@ -75,29 +76,33 @@ azd auth login
 ```
 
 Then, execute the `azd init` command to initialize the environment.
+
 ```
-azd init -t dotnet-architecture/eShopOnWeb 
+azd init -t dotnet-architecture/eShopOnWeb
 ```
 
 Run `azd up` to provision all the resources to Azure and deploy the code to those resources.
+
 ```
-azd up 
+azd up
 ```
 
 According to the prompt, enter an `env name`, and select `subscription` and `location`, these are the necessary parameters when you create resources. Wait a moment for the resource deployment to complete, click the web endpoint and you will see the home page.
 
 **Notes:**
+
 1. Considering security, we store its related data (id, password) in the **Azure Key Vault** when we create the database, and obtain it from the Key Vault when we use it. This is different from directly deploying applications locally.
 2. The resource group name created in azure portal will be **rg-{env name}**.
 
 You can also run the sample directly locally (See below).
 
 ## Running the sample locally
-Most of the site's functionality works with just the web application running. However, the site's Admin page relies on Blazor WebAssembly running in the browser, and it must communicate with the server using the site's PublicApi web application. You'll need to also run this project. You can configure Visual Studio to start multiple projects, or just go to the PublicApi folder in a terminal window and run `dotnet run` from there. After that from the Web folder you should run `dotnet run --launch-profile Web`. Now you should be able to browse to `https://localhost:5001/`. The admin part in Blazor is accessible to `https://localhost:5001/admin`  
+
+Most of the site's functionality works with just the web application running. However, the site's Admin page relies on Blazor WebAssembly running in the browser, and it must communicate with the server using the site's PublicApi web application. You'll need to also run this project. You can configure Visual Studio to start multiple projects, or just go to the PublicApi folder in a terminal window and run `dotnet run` from there. After that from the Web folder you should run `dotnet run --launch-profile Web`. Now you should be able to browse to `https://localhost:5001/`. The admin part in Blazor is accessible to `https://localhost:5001/admin`
 
 Note that if you use this approach, you'll need to stop the application manually in order to build the solution (otherwise you'll get file locking errors).
 
-After cloning or downloading the sample you must setup your database. 
+After cloning or downloading the sample you must setup your database.
 To use the sample with a persistent database, you will need to run its Entity Framework Core migrations before you will be able to run the app.
 
 You can also run the samples in Docker (see below).
@@ -106,42 +111,42 @@ You can also run the samples in Docker (see below).
 
 1. By default, the project uses a real database. If you want an in memory database, you can add in the `appsettings.json` file in the Web folder
 
-    ```json
+   ```json
    {
-       "UseOnlyInMemoryDatabase": true
+     "UseOnlyInMemoryDatabase": true
    }
-    ```
+   ```
 
 1. Ensure your connection strings in `appsettings.json` point to a local SQL Server instance.
 1. Ensure the tool EF was already installed. You can find some help [here](https://docs.microsoft.com/ef/core/miscellaneous/cli/dotnet)
 
-    ```
-    dotnet tool update --global dotnet-ef
-    ```
+   ```
+   dotnet tool update --global dotnet-ef
+   ```
 
 1. Open a command prompt in the Web folder and execute the following commands:
 
-    ```
-    dotnet restore
-    dotnet tool restore
-    dotnet ef database update -c catalogcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj
-    dotnet ef database update -c appidentitydbcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj
-    ```
+   ```
+   dotnet restore
+   dotnet tool restore
+   dotnet ef database update -c catalogcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj
+   dotnet ef database update -c appidentitydbcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj
+   ```
 
-    These commands will create two separate databases, one for the store's catalog data and shopping cart information, and one for the app's user credentials and identity data.
+   These commands will create two separate databases, one for the store's catalog data and shopping cart information, and one for the app's user credentials and identity data.
 
 1. Run the application.
 
-    The first time you run the application, it will seed both databases with data such that you should see products in the store, and you should be able to log in using the demouser@microsoft.com account.
+   The first time you run the application, it will seed both databases with data such that you should see products in the store, and you should be able to log in using the demouser@microsoft.com account.
 
-    Note: If you need to create migrations, you can use these commands:
+   Note: If you need to create migrations, you can use these commands:
 
-    ```
-    -- create migration (from Web folder CLI)
-    dotnet ef migrations add InitialModel --context catalogcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj -o Data/Migrations
+   ```
+   -- create migration (from Web folder CLI)
+   dotnet ef migrations add InitialModel --context catalogcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj -o Data/Migrations
 
-    dotnet ef migrations add InitialIdentityModel --context appidentitydbcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj -o Identity/Migrations
-    ```
+   dotnet ef migrations add InitialIdentityModel --context appidentitydbcontext -p ../Infrastructure/Infrastructure.csproj -s Web.csproj -o Identity/Migrations
+   ```
 
 ## Running the sample in the dev container
 

@@ -4,13 +4,13 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.ApplicationCore.Exceptions;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.ApplicationCore.Specifications;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.ApplicationCore.Exceptions;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Specifications;
 using MinimalApi.Endpoint;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogItemEndpoints;
+namespace NEXStore.PublicApi.CatalogItemEndpoints;
 
 /// <summary>
 /// Creates a new Catalog Item

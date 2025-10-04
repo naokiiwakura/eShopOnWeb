@@ -1,11 +1,11 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.ApplicationCore.Services;
-using Microsoft.eShopWeb.Infrastructure.Data;
-using Microsoft.eShopWeb.Infrastructure.Data.Queries;
-using Microsoft.eShopWeb.Infrastructure.Logging;
-using Microsoft.eShopWeb.Infrastructure.Services;
+﻿using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Services;
+using NEXStore.Infrastructure.Data;
+using NEXStore.Infrastructure.Data.Queries;
+using NEXStore.Infrastructure.Logging;
+using NEXStore.Infrastructure.Services;
 
-namespace Microsoft.eShopWeb.Web.Configuration;
+namespace NEXStore.Web.Configuration;
 
 public static class ConfigureCoreServices
 {

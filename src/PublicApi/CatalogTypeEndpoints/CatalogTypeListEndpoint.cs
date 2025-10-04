@@ -4,11 +4,11 @@ using AutoMapper;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.ApplicationCore.Interfaces;
 using MinimalApi.Endpoint;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogTypeEndpoints;
+namespace NEXStore.PublicApi.CatalogTypeEndpoints;
 
 /// <summary>
 /// List Catalog Types

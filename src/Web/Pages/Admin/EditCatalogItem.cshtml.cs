@@ -2,11 +2,11 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.ApplicationCore.Constants;
-using Microsoft.eShopWeb.Web.Interfaces;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.ApplicationCore.Constants;
+using NEXStore.Web.Interfaces;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Pages.Admin;
+namespace NEXStore.Web.Pages.Admin;
 
 [Authorize(Roles = BlazorShared.Authorization.Constants.Roles.ADMINISTRATORS)]
 public class EditCatalogItemModel : PageModel

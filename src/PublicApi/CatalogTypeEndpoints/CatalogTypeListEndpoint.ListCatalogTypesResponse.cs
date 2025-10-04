@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogTypeEndpoints;
+namespace NEXStore.PublicApi.CatalogTypeEndpoints;
 
 public class ListCatalogTypesResponse : BaseResponse
 {

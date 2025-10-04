@@ -1,10 +1,10 @@
 ﻿using MediatR;
-using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.ApplicationCore.Specifications;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.ApplicationCore.Entities.OrderAggregate;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Specifications;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Features.MyOrders;
+namespace NEXStore.Web.Features.MyOrders;
 
 public class GetMyOrdersHandler : IRequestHandler<GetMyOrders, IEnumerable<OrderViewModel>>
 {

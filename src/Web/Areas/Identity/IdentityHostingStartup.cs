@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Hosting;
 
-[assembly: HostingStartup(typeof(Microsoft.eShopWeb.Web.Areas.Identity.IdentityHostingStartup))]
-namespace Microsoft.eShopWeb.Web.Areas.Identity;
+[assembly: HostingStartup(typeof(NEXStore.Web.Areas.Identity.IdentityHostingStartup))]
+namespace NEXStore.Web.Areas.Identity;
 
 public class IdentityHostingStartup : IHostingStartup
 {

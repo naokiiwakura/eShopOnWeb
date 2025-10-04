@@ -1,10 +1,10 @@
 ﻿using AutoMapper;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.PublicApi.CatalogBrandEndpoints;
-using Microsoft.eShopWeb.PublicApi.CatalogItemEndpoints;
-using Microsoft.eShopWeb.PublicApi.CatalogTypeEndpoints;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.PublicApi.CatalogBrandEndpoints;
+using NEXStore.PublicApi.CatalogItemEndpoints;
+using NEXStore.PublicApi.CatalogTypeEndpoints;
 
-namespace Microsoft.eShopWeb.PublicApi;
+namespace NEXStore.PublicApi;
 
 public class MappingProfile : Profile
 {

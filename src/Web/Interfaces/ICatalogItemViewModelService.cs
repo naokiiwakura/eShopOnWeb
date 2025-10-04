@@ -1,7 +1,7 @@
 ﻿using System.Threading.Tasks;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Interfaces;
+namespace NEXStore.Web.Interfaces;
 
 public interface ICatalogItemViewModelService
 {

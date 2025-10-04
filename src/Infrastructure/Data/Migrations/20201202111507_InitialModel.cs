@@ -1,7 +1,7 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace Microsoft.eShopWeb.Infrastructure.Data.Migrations;
+namespace NEXStore.Infrastructure.Data.Migrations;
 
 public partial class InitialModel : Migration
 {

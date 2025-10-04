@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.PublicApi.CatalogTypeEndpoints;
+﻿namespace NEXStore.PublicApi.CatalogTypeEndpoints;
 
 public class CatalogTypeDto
 {

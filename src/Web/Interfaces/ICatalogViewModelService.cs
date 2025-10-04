@@ -1,9 +1,9 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Services;
+namespace NEXStore.Web.Services;
 
 public interface ICatalogViewModelService
 {

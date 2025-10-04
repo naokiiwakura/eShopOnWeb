@@ -1,15 +1,15 @@
-version: '3.4'
+version: "3.4"
 
 services:
-  eshopwebmvc:
-    image: ${DOCKER_REGISTRY-}eshopwebmvc
+  nexwebmvc:
+    image: ${DOCKER_REGISTRY-}nexwebmvc
     build:
       context: .
       dockerfile: src/Web/Dockerfile
     depends_on:
       - "sqlserver"
-  eshoppublicapi:
-    image: ${DOCKER_REGISTRY-}eshoppublicapi
+  nexpublicapi:
+    image: ${DOCKER_REGISTRY-}nexpublicapi
     build:
       context: .
       dockerfile: src/PublicApi/Dockerfile
@@ -20,6 +20,5 @@ services:
     ports:
       - "1433:1433"
     environment:
-      - SA_PASSWORD=@someThingComplicated1234
+      - SA_PASSWORD=P@ssw0rd123
       - ACCEPT_EULA=Y
-

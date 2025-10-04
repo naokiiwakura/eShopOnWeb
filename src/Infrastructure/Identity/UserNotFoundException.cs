@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Microsoft.eShopWeb.Infrastructure.Identity;
+namespace NEXStore.Infrastructure.Identity;
 
 public class UserNotFoundException : Exception
 {

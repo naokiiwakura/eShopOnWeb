@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.PublicApi.AuthEndpoints;
+﻿namespace NEXStore.PublicApi.AuthEndpoints;
 
 public class ClaimValue
 {

@@ -4,7 +4,7 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 
-namespace Microsoft.eShopWeb.Web.HealthChecks;
+namespace NEXStore.Web.HealthChecks;
 
 public class HomePageHealthCheck : IHealthCheck
 {

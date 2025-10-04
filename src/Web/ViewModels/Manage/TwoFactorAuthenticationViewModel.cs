@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.Web.ViewModels.Manage;
+﻿namespace NEXStore.Web.ViewModels.Manage;
 
 public class TwoFactorAuthenticationViewModel
 {

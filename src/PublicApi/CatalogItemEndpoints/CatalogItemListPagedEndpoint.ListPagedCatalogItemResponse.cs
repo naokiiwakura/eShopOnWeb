@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogItemEndpoints;
+namespace NEXStore.PublicApi.CatalogItemEndpoints;
 
 public class ListPagedCatalogItemResponse : BaseResponse
 {

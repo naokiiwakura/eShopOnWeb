@@ -1,6 +1,6 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+﻿using NEXStore.ApplicationCore.Interfaces;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Services;
+namespace NEXStore.ApplicationCore.Services;
 
 public class UriComposer : IUriComposer
 {

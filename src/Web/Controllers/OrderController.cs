@@ -2,10 +2,10 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.eShopWeb.Web.Features.MyOrders;
-using Microsoft.eShopWeb.Web.Features.OrderDetails;
+using NEXStore.Web.Features.MyOrders;
+using NEXStore.Web.Features.OrderDetails;
 
-namespace Microsoft.eShopWeb.Web.Controllers;
+namespace NEXStore.Web.Controllers;
 
 [ApiExplorerSettings(IgnoreApi = true)]
 [Authorize] // Controllers that mainly require Authorization still use Controller/View; other pages use Pages

@@ -1,6 +1,6 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+﻿using NEXStore.ApplicationCore.Interfaces;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Entities;
+namespace NEXStore.ApplicationCore.Entities;
 
 public class CatalogType : BaseEntity, IAggregateRoot
 {

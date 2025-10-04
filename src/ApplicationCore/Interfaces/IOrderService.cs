@@ -1,7 +1,7 @@
 ﻿using System.Threading.Tasks;
-using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
+using NEXStore.ApplicationCore.Entities.OrderAggregate;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Interfaces;
+namespace NEXStore.ApplicationCore.Interfaces;
 
 public interface IOrderService
 {

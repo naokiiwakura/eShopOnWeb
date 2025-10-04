@@ -5,7 +5,7 @@ using BlazorShared;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Extensions.Options;
 
-namespace Microsoft.eShopWeb.Web.HealthChecks;
+namespace NEXStore.Web.HealthChecks;
 
 public class ApiHealthCheck : IHealthCheck
 {

@@ -1,7 +1,7 @@
 ﻿using Ardalis.Specification;
-using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
+using NEXStore.ApplicationCore.Entities.OrderAggregate;
 
-namespace Microsoft.eShopWeb.ApplicationCore.Specifications;
+namespace NEXStore.ApplicationCore.Specifications;
 
 public class CustomerOrdersSpecification : Specification<Order>
 {

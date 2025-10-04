@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Microsoft.eShopWeb.PublicApi.AuthEndpoints;
+namespace NEXStore.PublicApi.AuthEndpoints;
 
 public class AuthenticateResponse : BaseResponse
 {

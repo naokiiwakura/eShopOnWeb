@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.PublicApi;
+﻿namespace NEXStore.PublicApi;
 
 /// <summary>
 /// Base class used by API requests

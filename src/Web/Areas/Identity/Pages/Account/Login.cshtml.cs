@@ -5,10 +5,10 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Infrastructure.Identity;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Infrastructure.Identity;
 
-namespace Microsoft.eShopWeb.Web.Areas.Identity.Pages.Account;
+namespace NEXStore.Web.Areas.Identity.Pages.Account;
 
 [AllowAnonymous]
 public class LoginModel : PageModel

@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Identity;
 
-namespace Microsoft.eShopWeb.Web.ViewModels.Manage;
+namespace NEXStore.Web.ViewModels.Manage;
 
 public class ExternalLoginsViewModel
 {

@@ -5,12 +5,12 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Infrastructure.Identity;
-using Microsoft.eShopWeb.Web.Configuration;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Infrastructure.Identity;
+using NEXStore.Web.Configuration;
 using Microsoft.Extensions.Caching.Memory;
 
-namespace Microsoft.eShopWeb.Web.Controllers;
+namespace NEXStore.Web.Controllers;
 
 [Route("[controller]")]
 [ApiController]

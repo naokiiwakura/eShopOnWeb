@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity;
 
-namespace Microsoft.eShopWeb.Infrastructure.Identity;
+namespace NEXStore.Infrastructure.Identity;
 
 public class ApplicationUser : IdentityUser
 {

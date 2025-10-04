@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>	
-		<RootNamespace>Microsoft.eShopWeb.ApplicationCore</RootNamespace>
+		<RootNamespace>NEXStore.ApplicationCore</RootNamespace>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
 

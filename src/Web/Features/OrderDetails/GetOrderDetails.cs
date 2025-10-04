@@ -1,7 +1,7 @@
 ﻿using MediatR;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Features.OrderDetails;
+namespace NEXStore.Web.Features.OrderDetails;
 
 public class GetOrderDetails : IRequest<OrderDetailViewModel>
 {

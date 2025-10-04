@@ -1,7 +1,7 @@
 ﻿using Microsoft.OpenApi.Models;
 using Swashbuckle.AspNetCore.SwaggerGen;
 
-namespace Microsoft.eShopWeb.PublicApi;
+namespace NEXStore.PublicApi;
 
 public class CustomSchemaFilters : ISchemaFilter
 {

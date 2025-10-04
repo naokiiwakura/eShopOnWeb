@@ -5,11 +5,11 @@ using System.Security.Claims;
 using System.Text;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Identity;
-using Microsoft.eShopWeb.ApplicationCore.Constants;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Constants;
+using NEXStore.ApplicationCore.Interfaces;
 using Microsoft.IdentityModel.Tokens;
 
-namespace Microsoft.eShopWeb.Infrastructure.Identity;
+namespace NEXStore.Infrastructure.Identity;
 
 public class IdentityTokenClaimService : ITokenClaimsService
 {

@@ -1,8 +1,8 @@
 ﻿using System.Text.Encodings.Web;
 using System.Threading.Tasks;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
+using NEXStore.ApplicationCore.Interfaces;
 
-namespace Microsoft.eShopWeb.Web.Services;
+namespace NEXStore.Web.Services;
 
 public static class EmailSenderExtensions
 {

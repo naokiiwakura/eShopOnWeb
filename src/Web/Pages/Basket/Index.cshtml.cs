@@ -1,12 +1,12 @@
 ﻿using Ardalis.GuardClauses;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.ApplicationCore.Entities;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Web.Interfaces;
-using Microsoft.eShopWeb.Web.ViewModels;
+using NEXStore.ApplicationCore.Entities;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Web.Interfaces;
+using NEXStore.Web.ViewModels;
 
-namespace Microsoft.eShopWeb.Web.Pages.Basket;
+namespace NEXStore.Web.Pages.Basket;
 
 public class IndexModel : PageModel
 {

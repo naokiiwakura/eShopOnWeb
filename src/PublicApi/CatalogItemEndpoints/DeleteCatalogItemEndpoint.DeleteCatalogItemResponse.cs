@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Microsoft.eShopWeb.PublicApi.CatalogItemEndpoints;
+namespace NEXStore.PublicApi.CatalogItemEndpoints;
 
 public class DeleteCatalogItemResponse : BaseResponse
 {

@@ -1,4 +1,4 @@
-﻿namespace Microsoft.eShopWeb.Web;
+﻿namespace NEXStore.Web;
 
 public static class Constants
 {

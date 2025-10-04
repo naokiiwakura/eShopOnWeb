@@ -1,6 +1,6 @@
-﻿using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
+﻿using NEXStore.ApplicationCore.Entities.OrderAggregate;
 
-namespace Microsoft.eShopWeb.Web.ViewModels;
+namespace NEXStore.Web.ViewModels;
 
 public class OrderViewModel
 {

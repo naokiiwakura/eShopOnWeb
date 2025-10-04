@@ -3,11 +3,11 @@ using System.Threading.Tasks;
 using Ardalis.ApiEndpoints;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Infrastructure.Identity;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Infrastructure.Identity;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace Microsoft.eShopWeb.PublicApi.AuthEndpoints;
+namespace NEXStore.PublicApi.AuthEndpoints;
 
 /// <summary>
 /// Authenticates a user

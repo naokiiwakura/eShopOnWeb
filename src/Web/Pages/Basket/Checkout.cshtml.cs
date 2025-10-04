@@ -3,13 +3,13 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.eShopWeb.ApplicationCore.Entities.OrderAggregate;
-using Microsoft.eShopWeb.ApplicationCore.Exceptions;
-using Microsoft.eShopWeb.ApplicationCore.Interfaces;
-using Microsoft.eShopWeb.Infrastructure.Identity;
-using Microsoft.eShopWeb.Web.Interfaces;
+using NEXStore.ApplicationCore.Entities.OrderAggregate;
+using NEXStore.ApplicationCore.Exceptions;
+using NEXStore.ApplicationCore.Interfaces;
+using NEXStore.Infrastructure.Identity;
+using NEXStore.Web.Interfaces;
 
-namespace Microsoft.eShopWeb.Web.Pages.Basket;
+namespace NEXStore.Web.Pages.Basket;
 
 [Authorize]
 public class CheckoutModel : PageModel
